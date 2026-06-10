@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>Controle de Aulas</h1>
+        </header>
+        <main>
+            <div>
+                <label for="">Quantidade de Aulas:</label>
+                <input type="number" id="quantAulas">
+            </div>
+            <button id="btnCadastrar">Cadastrar</button>
+            <h2>Informações</h2>
+            
+            <div class="informacoes">
+                <p>Total de aulas: <span id="total">0</span></p>
+                <p>Aulas assistidas: <span id="assistidas">0</span></p>
+                <p>Aulas restantes: <span id="restantes">0</span></p>
+            </div>
+        
+            <h3>Progresso do aluno:</h3>
+            <div class="barra">
+                <div class="progresso" id="progresso"></div>
+            </div>
+            <p id="porcentagem">0%</p>
+        
+            <button id="btnAdicionar">Adicionar aula Assistida</button>
+        
+        </main>
+        <footer>
+            Projeto desenvolvido para controle de estudos.
+        </footer>
+    </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
